@@ -9,7 +9,7 @@ A modern, responsive web application for financial transaction tracking, approva
 This application is part of a decoupled frontend/backend architecture:
 
 - **Frontend Repository (This Repo)**: [finance-app-frontend](https://github.com/bjs04/finance-app-frtnd)
-- **Backend Repository**: [finance-app-backend](https://github.com/bjs04/finance-app-bknd) *(Spring Boot, Spring Security, JPA/Hibernate)*
+- **Backend Repository**: [finance-app-backend](https://github.com/bjs04/finance-app-bknd) *(Spring Boot, Spring Security, JPA/Hibernate, Redis)*
 
 ---
 
